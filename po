@@ -1,17 +1,1 @@
-[
-  {
-    "operation": "shift",
-    "spec": {
-      "data": {
-        "*": {
-          "code": {
-            "#SUfsdfCCESS": "data[&2].statfdsdus",
-            "#sdfds": "data[&2].dsfds"
-          },
-          "*": "data[&1].&"
-        }
-      },
-      "*": "&"
-    }
-  }
-]
+https://secure.p06.eloqua.com/api/REST/1.0/data/customObject/12?search=ModifiedAt%3E'2026-11-26%2010:00:00'&count=5&depth=complete
