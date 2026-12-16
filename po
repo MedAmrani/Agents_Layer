@@ -1,1 +1,31 @@
-https://secure.p06.eloqua.com/api/REST/1.0/data/customObject/12?search=ModifiedAt%3E'2026-11-26%2010:00:00'&count=5&depth=complete
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "consentEmail": {
+        "oui|Oui|OUI": { "#1": "consentEmail" },
+        "non|Non|NON": { "#0": "consentEmail" },
+        "*": { "$": "consentEmail" }
+      },
+      "consentSms": {
+        "oui|Oui|OUI": { "#1": "consentSms" },
+        "non|Non|NON": { "#0": "consentSms" },
+        "*": { "$": "consentSms" }
+      },
+      "consentPhone": {
+        "oui|Oui|OUI": { "#1": "consentPhone" },
+        "non|Non|NON": { "#0": "consentPhone" },
+        "*": { "$": "consentPhone" }
+      },
+      "*": "&"
+    }
+  },
+  {
+    "operation": "modify-overwrite-beta",
+    "spec": {
+      "consentEmail": "=toInteger",
+      "consentSms": "=toInteger",
+      "consentPhone": "=toInteger"
+    }
+  }
+]
